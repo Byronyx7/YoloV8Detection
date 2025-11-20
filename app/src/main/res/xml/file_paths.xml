@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Maps to /storage/emulated/0/ -->
+    <external-path name="external_files" path="."/>
+    
+    <!-- Maps to /storage/emulated/0/Android/data/com.example.yolov8detection/files/ -->
+    <external-files-path name="external_files_path" path="." />
+    
+    <!-- Maps to / (The entire device filesystem). Required for SD Cards (/storage/XXXX-XXXX/) -->
+    <root-path name="root" path="." />
+</paths>

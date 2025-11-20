@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- Image Preview -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="350dp"
+        android:layout_marginBottom="0dp"
+        android:elevation="4dp">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter"
+            android:background="#EEEEEE"
+            android:padding="4dp"
+            android:contentDescription="Selected image"/>
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="?android:attr/progressBarStyleLarge"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_gravity="center"
+            android:indeterminateTint="#CC0000"
+            android:visibility="gone"/>
+    </FrameLayout>
+
+    <!-- Detection Result -->
+    <TextView
+        android:id="@+id/resultText"
+        android:text=""
+        android:textSize="18sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginBottom="0dp"
+        android:textColor="#000000"
+        android:padding="0dp"
+        android:layout_marginTop="0dp"
+        android:elevation="2dp"/>
+
+    <!-- Buttons -->
+    <Button
+        android:id="@+id/selectButton"
+        android:text="Select Image from Gallery"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:backgroundTint="#CC0000"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"
+        android:layout_marginBottom="12dp"
+        android:elevation="2dp"/>
+
+    <Button
+        android:id="@+id/cameraButton"
+        android:text="Take Photo"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:backgroundTint="#000000"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"
+        android:layout_marginBottom="12dp"
+        android:elevation="2dp"/>
+
+    <Button
+        android:id="@+id/detectButton"
+        android:text="Save Results"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:backgroundTint="#CC0000"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"
+        android:layout_marginBottom="12dp"
+        android:elevation="2dp"/>
+</LinearLayout>
